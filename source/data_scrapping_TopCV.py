@@ -113,10 +113,12 @@ def data_scrapping():
             tmp_jobs_list = []
             link_description_list = []
 
-            # Process the loop to end the While loop
+            # Condition to end the While loop
             # If the link of the first job on the page already exists -> stop. No more page
             first_job_tag = all_jobs[0].select_one('h3.title a')
+
             is_duplicate_page = False
+
             if first_job_tag and first_job_tag.has_attr('href'):
                 first_link = first_job_tag['href'].split('&u_sr_id=')[0]
                 if first_link in existed_links:
