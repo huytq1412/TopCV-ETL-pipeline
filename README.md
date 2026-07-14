@@ -110,3 +110,12 @@ Sau khi chạy thành công main.py, hệ thống sẽ tự động xuất 3 bi�
 2. job_heatmap.png: Bản đồ nhiệt (Heatmap) thể hiện sự tập trung việc làm tại các tỉnh thành.
 
 3. techtrend.png: Biểu đồ cột (Barplot) đếm số lượng tin tuyển dụng dựa trên các từ khóa công n3. ghệ thịnh hành (Python, React, AWS, v.v.).
+
+## 📝 Định dạng Dữ liệu Đầu ra (Output Format)
+
+Dữ liệu sau khi làm sạch sẽ được lưu trữ trong PostgreSQL với cấu trúc tối ưu cho phân tích:
+
+*   **job_title:** (String) Tên vị trí tuyển dụng nguyên bản.
+*   **job_group:** (String) Nhóm ngành nghề đã được phân loại chuẩn hóa (VD: Backend Developer, Data, Intern).
+*   **min_salary / max_salary:** (Numeric) Mức lương thấp nhất và cao nhất đã được quy đổi thống nhất về VND.
+*   **city / district:** (String) Vị trí địa lý đã được phân tách rõ ràng.
