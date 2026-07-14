@@ -118,4 +118,4 @@ Dữ liệu sau khi làm sạch sẽ được lưu trữ trong PostgreSQL với 
 *   **job_title:** (String) Tên vị trí tuyển dụng nguyên bản.
 *   **job_group:** (String) Nhóm ngành nghề đã được phân loại chuẩn hóa (VD: Backend Developer, Data, Intern).
 *   **min_salary / max_salary:** (Numeric) Mức lương thấp nhất và cao nhất đã được quy đổi thống nhất về VND.
-*   **city / district:** (String) Vị trí địa lý đã được phân tách rõ ràng.
+*   **city / district:** (String) Vị trí địa lý đã được phân tách rõ ràng...
